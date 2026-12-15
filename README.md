@@ -1,5 +1,7 @@
 # Amsterdam Airbnb Dashboard
 
+[Open the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/fara.rahimi/viz/WheretolaunchanAirbnbcleaningstartupinAmsterdam/Dashboard)
+
 ## Question
 In which three Amsterdam neighbourhoods should an Airbnb cleaning startup launch first?
 
@@ -32,3 +34,19 @@ https://insideairbnb.com/get-the-data/
   stay the same.
 
 ## Finding
+The startup should launch first in Centrum-West, Centrum-Oost and De Baarsjes - Oud-West.
+
+- **Proof:** these three of the 22 neighbourhoods have 48% of all reviews from the last 12 months.
+  They are also next to each other, so one team can cover them.
+- **Surprise:** more listings does not mean more work. De Baarsjes - Oud-West has the most active
+  listings (1,169), but only 10.3 reviews per listing. Centrum-West has 894 active listings and
+  23.8 reviews per listing.
+- **Check:** the top three stay the same without the hotel-like listings, and also when I look at
+  whole homes only.
+- **Next step:** start in Centrum-West, the busiest area, and contact hosts with several listings
+  first, because one customer can bring several homes.
+- **Risk:** since April 2026, homes in eight areas, most of them in the centre, can be rented to
+  tourists for only 15 nights a year instead of 30
+  ([official decision, in Dutch](https://zoek.officielebekendmakingen.nl/gmb-2026-151001.pdf)).
+  Part of this data is from before the new rule, so there may be less cleaning work there in the
+  future.
