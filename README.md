@@ -26,5 +26,9 @@ https://insideairbnb.com/get-the-data/
   can compare neighbourhoods but do not count stays.
 - New listings without reviews are not counted as active.
 - The data is one snapshot, so it cannot show growth.
+- Some listings look more like hotels than homes. I call a listing "hotel-like" if it has more
+  than 100 reviews in 12 months. This cutoff is my own choice, not an official rule. There are 90
+  of these listings, with about 18% of all reviews. Without them, the top three neighbourhoods
+  stay the same.
 
 ## Finding
